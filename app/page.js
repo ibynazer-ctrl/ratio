@@ -312,7 +312,7 @@ export default function Home() {
               <p className="muted">384 U.S. 436 (1966) · majority and dissents briefed together</p>
             </div>
             <div className="score">
-              <p className="big pop">15/15</p>
+              <p className="big pop">22/22</p>
               <p className="muted">quotes verified word for word</p>
             </div>
           </div>
