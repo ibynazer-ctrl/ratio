@@ -11,10 +11,6 @@ const BADGE = { verified: ["ok", "✓ Verified"], close: ["close", "~ Close matc
 // Hero opinion page: [width %, kind]
 const DOC = [[60, "h"], [100, ""], [96, ""], [99, ""], [88, "g"], [92, ""], [97, ""], [70, ""], [100, ""], [74, "g"], [94, ""], [85, ""], [98, ""], [60, ""]];
 
-function Logo({ height = 12 }) {
-  return <img src="/n4zer.png" alt="N4ZER" style={{ height, width: "auto" }} />;
-}
-
 export default function Home() {
   const [tab, setTab] = useState("search");
   const [query, setQuery] = useState("");
@@ -124,8 +120,6 @@ export default function Home() {
       <header className="nav wrap">
         <a href="#top" className="brand">
           <span className="brand-name">Ratio</span>
-          <span className="by">BY</span>
-          <Logo />
         </a>
         <nav className="links">
           <a href="#how">How it works</a>
@@ -348,7 +342,6 @@ export default function Home() {
 
       <footer className="foot">
         <span className="foot-left">
-          <Logo height={10} />
           RATIO · CASE DATA FROM COURTLISTENER · NOT LEGAL ADVICE
         </span>
         <span className="foot-right">
