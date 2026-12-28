@@ -4,7 +4,7 @@
 
 Named for the *ratio decidendi*: the reasoning a decision rests on.
 
-This is the website version of my [Case Briefer](https://github.com/ibynazer-ctrl/case-briefer). Built by Ibrahim Nazer under the N4ZER brand.
+This is the website version of my [Case Briefer](https://github.com/ibynazer-ctrl/case-briefer). Built by Ibrahim Nazer.
 
 ## Why quote verification?
 
