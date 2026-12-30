@@ -1,14 +1,14 @@
 # Ratio
 
-**Find the reason the court decided.** Search any U.S. court opinion, paste one, or upload a PDF. Ratio writes a full case brief and **checks every supporting quote against the opinion**, so you can see which parts of the brief are grounded in the court's own words.
+A web app that writes case briefs from U.S. court opinions and checks every supporting quote against the opinion text. Search for a case, paste an opinion, or upload a PDF.
 
-Named for the *ratio decidendi*: the reasoning a decision rests on.
+**Live site:** https://ratio-briefs.vercel.app
 
-This is the website version of my [Case Briefer](https://github.com/ibynazer-ctrl/case-briefer). Built by Ibrahim Nazer.
+The name comes from *ratio decidendi*, the reasoning a decision rests on. Ratio is the website version of my earlier [Case Briefer](https://github.com/ibynazer-ctrl/case-briefer).
 
-## Why quote verification?
+## Quote verification
 
-The biggest risk in legal AI is invented quotes and cases. Ratio requires the model to back every section with exact quotes from the opinion, then checks each one in code:
+Language models can invent quotes. Ratio asks the model to support each section with exact quotes from the opinion, then checks each one in code:
 
 | Mark | Meaning |
 |---|---|
@@ -19,11 +19,11 @@ The biggest risk in legal AI is invented quotes and cases. Ratio requires the mo
 
 ## Features
 
-- **Three ways in:** search case law by name or citation through the free [CourtListener](https://www.courtlistener.com) API, paste the opinion, or upload a PDF
+- **Input:** search case law by name or citation through the free [CourtListener](https://www.courtlistener.com) API, paste the opinion, or upload a PDF
 - **Full cases:** pulls every opinion in a case (lead, concurrences, dissents) and briefs them together
 - **Standard brief format:** Procedural History, Facts, Issue(s), Rule, Holding, Reasoning, Disposition, and Concurrences & Dissents, plus a one-line bottom line
 - **Downloads:** Word (.docx) and Markdown
-- **Cost controls:** 3 free briefs per visitor per day
+- **Usage limit:** 3 free briefs per visitor per day
 
 ## How it works
 
@@ -36,7 +36,7 @@ The biggest risk in legal AI is invented quotes and cases. Ratio requires the mo
 
 Next.js (App Router) · React · Anthropic Claude API · CourtListener API · unpdf · docx · Vercel.
 
-## Run it yourself
+## Run it locally
 
 ```bash
 npm install
@@ -49,6 +49,13 @@ npm test
 
 Import the repo into Vercel (Next.js preset) and add two environment variables: `ANTHROPIC_API_KEY` and `COURTLISTENER_TOKEN`.
 
----
+## Limitations
 
-AI-generated briefs for study and research. Not legal advice. Always read the opinion itself.
+- A verified quote shows that the text is in the opinion, not that the brief interprets it correctly. Always read the opinion.
+- PDFs must be 4 MB or smaller.
+- Opinions over 400,000 characters are cut off at that length.
+- For study and research only. Not legal advice.
+
+## Author
+
+Ibrahim Nazer, Indiana University Bloomington
